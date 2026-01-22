@@ -1,0 +1,43 @@
+<header class="fixed top-0 inset-x-0 bg-cream/95 backdrop-blur border-b border-border z-50">
+  <div class="container-wide flex items-center justify-between h-20">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="assets/img/logo_no_bg.png" alt="Aesthetic Painting & Decorating" class="h-14 w-auto">
+      <span class="sr-only">Aesthetic Painting & Decorating</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8 text-sm font-medium" id="desktopNav">
+      <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+      <a href="about.html" class="nav-link" data-page="about.html">About</a>
+      <a href="services.html" class="nav-link" data-page="services.html">Services</a>
+      <a href="gallery.html" class="nav-link" data-page="gallery.html">Gallery</a>
+      <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+    </nav>
+    <div class="hidden lg:flex items-center gap-4">
+      <a href="tel:+64221668473"
+        class="flex items-center gap-2 text-sm text-neutral-600 hover:text-primary transition-colors">
+        <i data-lucide="phone" class="h-4 w-4"></i>
+        <span>022 166 8473</span>
+      </a>
+      <a href="contact.html" class="btn btn-primary text-sm px-5 py-2.5">Get a Quote</a>
+    </div>
+    <button id="mobileToggle" class="lg:hidden p-2 rounded-md border border-border text-charcoal"
+      aria-label="Toggle menu">
+      <i data-lucide="menu" class="h-6 w-6"></i>
+    </button>
+  </div>
+  <div id="mobileNav" class="lg:hidden hidden border-t border-border bg-cream">
+    <nav class="container-wide py-4 flex flex-col gap-2">
+      <a href="index.html" class="mobile-link" data-page="index.html">Home</a>
+      <a href="about.html" class="mobile-link" data-page="about.html">About</a>
+      <a href="services.html" class="mobile-link" data-page="services.html">Services</a>
+      <a href="gallery.html" class="mobile-link" data-page="gallery.html">Gallery</a>
+      <a href="contact.html" class="mobile-link" data-page="contact.html">Contact</a>
+      <div class="pt-2 flex flex-col gap-3">
+        <a href="tel:+64221668473" class="flex items-center gap-2 text-neutral-700">
+          <i data-lucide="phone" class="h-4 w-4"></i>
+          <span>022 166 8473</span>
+        </a>
+        <a href="contact.html" class="btn btn-primary text-sm justify-center">Get a Quote</a>
+      </div>
+    </nav>
+  </div>
+</header>
