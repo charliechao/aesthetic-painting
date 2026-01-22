@@ -84,25 +84,60 @@
                             Auckland projects.</p>
                     </div>
                     <div class="grid md:grid-cols-2 gap-10 lg:gap-12">
+                        <!-- Interior Card -->
                         <div class="bg-white rounded-2xl border border-border shadow-soft p-5 space-y-4">
-                            <div class="relative overflow-hidden rounded-xl">
-                                <img src="assets/pic/Atanga Interior 1 AFTER.jpeg"
-                                    alt="Interior living room transformation - Atanga project"
-                                    class="w-full aspect-[3/2] object-cover">
+                            <div class="ba-toggle-container group relative aspect-[3/2] overflow-hidden rounded-xl cursor-pointer"
+                                onclick="this.classList.toggle('show-after')">
+                                <!-- Before -->
+                                <div class="absolute inset-0">
+                                    <img src="assets/pic/Atanga Interior 1 BEFORE.jpeg" alt="Interior Before"
+                                        class="w-full h-full object-cover">
+                                    <span
+                                        class="before-badge absolute top-4 left-4 bg-charcoal/80 text-cream text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full z-10 transition-opacity duration-300">Before</span>
+                                </div>
+                                <!-- After -->
+                                <div class="after-image absolute inset-0 opacity-0 transition-opacity duration-500">
+                                    <img src="assets/pic/Atanga Interior 1 AFTER.jpeg" alt="Interior After"
+                                        class="w-full h-full object-cover">
+                                    <span
+                                        class="absolute top-4 left-4 bg-primary text-cream text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full z-10 shadow-soft">After</span>
+                                </div>
+                                <!-- Hint -->
+                                <div
+                                    class="toggle-hint absolute bottom-4 left-1/2 -translate-x-1/2 bg-charcoal/60 text-white/90 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 backdrop-blur-sm pointer-events-none z-20">
+                                    Click to Compare</div>
                             </div>
-                            <h3 class="font-display text-xl">Interior Living Room Transformation</h3>
-                            <p class="text-neutral-700">Complete interior repaint with wall repairs and modern neutral
-                                tones.</p>
+                            <h3 class="font-display text-xl">Interior Transformation</h3>
+                            <p class="text-neutral-700">Complete interior repaint with premium finishes and attention to
+                                detail.</p>
                         </div>
+
+                        <!-- Exterior Card -->
                         <div class="bg-white rounded-2xl border border-border shadow-soft p-5 space-y-4">
-                            <div class="relative overflow-hidden rounded-xl">
-                                <img src="assets/pic/Huia Exterior AFTER.jpeg"
-                                    alt="Exterior home transformation - Huia project"
-                                    class="w-full aspect-[3/2] object-cover">
+                            <div class="ba-toggle-container group relative aspect-[3/2] overflow-hidden rounded-xl cursor-pointer"
+                                onclick="this.classList.toggle('show-after')">
+                                <!-- Before -->
+                                <div class="absolute inset-0">
+                                    <img src="assets/pic/Exterior BEfORE.jpeg" alt="Exterior Before"
+                                        class="w-full h-full object-cover">
+                                    <span
+                                        class="before-badge absolute top-4 left-4 bg-charcoal/80 text-cream text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full z-10 transition-opacity duration-300">Before</span>
+                                </div>
+                                <!-- After -->
+                                <div class="after-image absolute inset-0 opacity-0 transition-opacity duration-500">
+                                    <img src="assets/pic/Exterior AFTER.jpeg" alt="Exterior After"
+                                        class="w-full h-full object-cover">
+                                    <span
+                                        class="absolute top-4 left-4 bg-primary text-cream text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full z-10 shadow-soft">After</span>
+                                </div>
+                                <!-- Hint -->
+                                <div
+                                    class="toggle-hint absolute bottom-4 left-1/2 -translate-x-1/2 bg-charcoal/60 text-white/90 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 backdrop-blur-sm pointer-events-none z-20">
+                                    Click to Compare</div>
                             </div>
-                            <h3 class="font-display text-xl">Exterior Home Renovation</h3>
-                            <p class="text-neutral-700">Full exterior repaint including weatherboard preparation and
-                                protection.</p>
+                            <h3 class="font-display text-xl">Exterior Renovation</h3>
+                            <p class="text-neutral-700">Full exterior transformation with durable, high-quality
+                                coatings.</p>
                         </div>
                     </div>
                     <div class="text-center mt-12">

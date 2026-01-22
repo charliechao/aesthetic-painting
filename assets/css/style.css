@@ -348,3 +348,17 @@ body {
   color: #8a6a3a;
   font-weight: 600;
 }
+
+/* Before/After Toggle Effect */
+.ba-toggle-container .after-image {
+  pointer-events: none;
+}
+
+.ba-toggle-container.show-after .after-image {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.ba-toggle-container.show-after .before-badge {
+  opacity: 0;
+}
